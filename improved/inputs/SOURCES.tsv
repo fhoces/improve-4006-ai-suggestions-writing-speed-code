@@ -1,0 +1,3 @@
+file	public_address	date	sha256	note
+(none)	-	2026-12-29	-	The records the code reads (participant table, interaction log, essays) are not published. Only made-up files, made by code/make_fake.py, were used.
+paper (read, not an input)	https://arxiv.org/abs/2409.11360v3	2026-12-29	fc9317982fbb30839c33e3c579505485098373391a457ade2d5cbef8bd086649	census copy of arXiv v3; not shipped

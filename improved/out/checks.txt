@@ -1,0 +1,19 @@
+PASS	hand case default	ours (1, 2, 1.5, 0.5) by hand (1, 2, 1.5, 0.5)
+PASS	hand case {'duration': 'first_input_to_submit'}	ours (1, 2, 1.0, 0.0) by hand (1, 2, 1.0, 0.0)
+PASS	hand case {'zero_accepted': 'keep_zero'}	ours (1, 3, 2.5, 0.666666666667) by hand (1, 3, 2.5, 0.666666666667)
+PASS	hand case {'zero_accepted': 'keep_inf'}	ours (1, 3, 1.5, 0.0) by hand (1, 3, 1.5, 0.0)
+PASS	hand case means in words per second per suggestion	ours (1.0, 0.75) by hand (1.0, 0.75)
+PASS	printed 4.1.1 identity U=10614.0	ours 0.2708 printed 0.27
+PASS	printed 4.1.1 identity U=10748.0	ours 0.2869 printed 0.29
+PASS	pipeline = reference on fake, 24 switch settings	24 of 24 agree
+PASS	pipeline = reference on fake2, 24 switch settings	24 of 24 agree
+PASS	planted error M1 attention check kept is caught	caught under 24 of 24 settings; under the defaults: yes
+PASS	planted error M2 cap < 7 not <= 7 is caught	caught under 24 of 24 settings; under the defaults: yes
+PASS	planted error M3 No AI condition kept is caught	caught under 16 of 24 settings; under the defaults: no
+PASS	planted error M4 essays merged on participant only is caught	caught under 23 of 24 settings; under the defaults: yes
+PASS	planted error M5 country groups swapped is caught	caught under 24 of 24 settings; under the defaults: yes
+PASS	planted error M6 participant means always is caught	caught under 12 of 24 settings; under the defaults: yes
+PASS	planted error M7 divided by shown, not accepted is caught	caught under 24 of 24 settings; under the defaults: yes
+PASS	planted error M8 submit of the participant's last task is caught	caught under 24 of 24 settings; under the defaults: yes
+PASS	planted error M9 zero-accepted essays not dropped is caught	caught under 8 of 24 settings; under the defaults: yes
+0 failed of 18

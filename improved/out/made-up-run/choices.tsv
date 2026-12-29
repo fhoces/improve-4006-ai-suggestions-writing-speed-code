@@ -1,0 +1,12 @@
+switch	value	place_in_paper
+unit_of_test	task	not stated; section 4.1.1 U and D imply n1*n2 = 144*116 tasks, so task level (task | participant)
+zero_accepted	drop	not stated; section 4.1.3 and footnotes 6, 7 (drop | keep_inf | keep_zero)
+max_accepted	7	section 4.1.3 and footnote 7: 'up to seven', inclusive
+word_count	whitespace	section 3.5.1 item 4: 'number of words in the essay' (whitespace | regex_words)
+duration	start_to_submit	section 3.5.1 item 4: 'time taken to finish the essay' (start_to_submit | first_input_to_submit)
+group_order	India_first	section 4.1.3: D negative with Indians lower, so U and D are those of the India sample (India_first | US_first)
+p_method	auto	section 4.1: Mann-Whitney U test, two-sided assumed (scipy method: auto | asymptotic | exact)
+writing_tasks_only	food, celebrity, festival, email	section 3.2 and section 4 (472 essays); attention check dropped
+ai_condition_only	AI	footnote 6
+accepted	count of TAB accepts in the task	section 3.3.1
+words_counted	all words of the final essay	section 3.5.1 item 4: formula 'Number of words in the essay'; its prose says 'words written by the user' (alternative, not a switch: words typed by the participant only, without accepted suggestions; added by the second check)

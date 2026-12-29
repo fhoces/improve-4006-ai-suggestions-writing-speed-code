@@ -1,0 +1,6 @@
+participant_id,country,condition,age,gender
+i1,India,AI,30,Woman
+i2,India,AI,,Man
+u1,United States,AI,41,Man
+u2,United States,AI,25,
+n1,India,NoAI,33,Woman

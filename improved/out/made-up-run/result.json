@@ -1,0 +1,20 @@
+{
+  "first_group": "India",
+  "second_group": "United States",
+  "n_first": 86,
+  "n_second": 81,
+  "U": 2662.0,
+  "p": 0.008604527231027203,
+  "cliffs_delta": -0.23571633649153034,
+  "mean_first": 0.16067487761691676,
+  "mean_second": 0.21227662574404227,
+  "settings": {
+    "unit_of_test": "task",
+    "zero_accepted": "drop",
+    "max_accepted": 7,
+    "word_count": "whitespace",
+    "duration": "start_to_submit",
+    "group_order": "India_first",
+    "p_method": "auto"
+  }
+}
