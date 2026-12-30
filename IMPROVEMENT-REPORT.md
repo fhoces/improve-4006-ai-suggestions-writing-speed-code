@@ -5,8 +5,8 @@
 | Study | AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances |
 | Authors | Dhruv Agarwal, Mor Naaman and Aditya Vashistha, 2025 (CHI 2025) |
 | Version used | arXiv 2409.11360 version 3, 12 March 2025, the text of the CHI 2025 article: https://arxiv.org/abs/2409.11360v3 (publisher's page: https://doi.org/10.1145/3706598.3713564) |
-| Census score before | 3 of 7: method described in detail; the experiment, its measures and its tests are printed; no code or data published |
-| Census score after | 4 of 7 (proposed): code written from the paper, from the session records it describes to the main number, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; the experiment, its measures and its tests are printed; no code or data published |
+| Census score after | 3 of 6 (proposed): code written from the paper, from the session records it describes to the main number, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 3.24 dollars at API list prices: 1.57 for the searches, the code and its checks and 1.67 for the second check and this repository |
